@@ -1,9 +1,12 @@
 A FORTRAN code for simple protein-protein docking. The code needs two PDB input files and uses the Fobonacci-grid golden ratio approach to generate the poses.
 
+For compilation use BLAS libraries with required compiler:
 
-QUICK DOCKING - Version 1.0 (10/1/2013)
+eg: ifort -o  quick_docking  quick_docking.f90 -llapack -lblas
 
-USAGE: ./quick_docking pdb1 pdb2 [n] [rotations] [min_distance]
+###QUICK DOCKING - Version 1.0 (10/1/2013)
+
+###USAGE: ./quick_docking pdb1 pdb2 [n] [rotations] [min_distance]
 
 pdb1 - PDB file of molecule A
 
